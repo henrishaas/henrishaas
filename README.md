@@ -3,9 +3,9 @@
 🚀 **Programador Junior | JavaScript & Python**  
 🇧🇷 Brazil
 
-Desenvolvo **Landing Pages**, **Dashboards**, **Plataformas SaaS**, **Chat-Bots**, **Automações**.  
+Desenvolvo **Landing Pages**, **Dashboards**, **CRM** e **MUITO MAIS**.  
 
-Estou profundamente focado em **desenvolvimento web**, **landing pages de alta conversão**, **interfaces modernas**, **automações** e **chat-bots**.
+Estou profundamente focado em **desenvolvimento web**, **landing pages de alta conversão**, **interfaces modernas**, **Dashboards Administrativas e financeiras**.
 
 
 ---
@@ -33,9 +33,9 @@ Estou profundamente focado em **desenvolvimento web**, **landing pages de alta c
 
 -   🌐 Landing Pages de alta conversão
 -   ⚡ Desenvolvimento Web moderno
--   🧩 Plataformas SaaS
+-   🧩 Dashboards
 -   ⚙️ Automações e integrações
--   🤖 Chat-Bots
+-   🤖 CRM
 
 ---
 
