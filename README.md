@@ -1,6 +1,6 @@
 # Olá 👋, Eu sou Henrique Haas Sfoggia
 
-🚀 **Programador Junior | JavaScript & Python**  
+🚀 **Desenvolvedor Full Stack**  
 🇧🇷 Brazil
 
 Desenvolvo **Landing Pages**, **Dashboards**, **CRM** e **MUITO MAIS**.  
