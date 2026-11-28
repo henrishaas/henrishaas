@@ -1,6 +1,6 @@
 # Olá 👋, Eu sou Henrique Haas Sfoggia
 
-🚀 **Desenvolvedor Full Stack**  
+🚀 **Desenvolvedor Web**  
 🇧🇷 Brazil
 
 Desenvolvo **Landing Pages**, **Dashboards**, **CRM** e **MUITO MAIS**.  
