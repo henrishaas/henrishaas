@@ -16,7 +16,7 @@ Estou profundamente focado em **desenvolvimento web**, **landing pages de alta c
   <a href="https://github.com/henrishaas">
     <img src="https://img.shields.io/badge/GitHub-henrishaas-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://instagram.com/henrishaas">
+  <a href="https://instagram.com/henrishaas.co">
     <img src="https://img.shields.io/badge/Instagram-@henrishaas-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.tiktok.com/@henrishaas">
